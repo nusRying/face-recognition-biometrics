@@ -1,0 +1,5 @@
+opencv-python>=4.5
+numpy
+mediapipe
+face_recognition
+dlib
